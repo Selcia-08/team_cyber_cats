@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fair Dispatch System - Human-Centric Decisions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Viga&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Using a simple SVG favicon for now, can be replaced -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚚</text></svg>">
+</head>
+
+<body>
+    <!-- Live Animated Background -->
+    <div class="bg-animation">
+        <div class="network-grid"></div>
+        <!-- Random Floating Particles -->
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">FairDispatch</div>
+            <nav>
+                <!-- Simple nav for visual completeness -->
+                <!-- <a href="#features">Features</a> -->
+                <a href="login.html" id="auth-btn" class="btn-secondary">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Fair Dispatch. Human Decisions.</h1>
+                <p class="subheading">A transparent dispatch system that balances workload, safety, and trust.</p>
+                <!-- <a href="#features" class="btn-primary">View Features</a> -->
+            </div>
+            <!-- Abstract Graphic / Illustration Element -->
+            <div class="hero-graphic">
+                <div class="circle-mint"></div>
+                <div class="circle-teal"></div>
+            </div>
+        </section>
+
+        <!-- Dashboard Integration Section -->
+        <section id="dashboard" class="dashboard-section">
+            <div class="container">
+                <div class="dashboard-header">
+                    <h2>Live Dispatch Console</h2>
+                    <button id="run-assignment-btn" class="btn-primary">Run Fair Assignment</button>
+                    <div id="status-message" class="status-msg"></div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Drivers Panel -->
+                    <div class="panel">
+                        <h3>Active Drivers (Workload History)</h3>
+                        <div id="drivers-list" class="list-container">
+                            <p class="loading-text">Loading drivers...</p>
+                        </div>
+                    </div>
+
+                    <!-- Routes Panel -->
+                    <div class="panel">
+                        <h3>Unassigned Routes</h3>
+                        <div id="routes-list" class="list-container">
+                            <p class="loading-text">Loading routes...</p>
+                        </div>
+                    </div>
+
+                    <!-- Assignments Panel -->
+                    <div class="panel wide">
+                        <h3>Recent Assignments & Explanations</h3>
+                        <div id="assignments-list" class="list-container">
+                            <p class="text-muted">No recent assignments.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section Removed -->
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Fair Dispatch Systems. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
